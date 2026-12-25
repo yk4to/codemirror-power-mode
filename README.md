@@ -3,6 +3,8 @@
 Power Mode for [CodeMirror 6](https://codemirror.net/): particles fly and the editor shakes as you type.
 Inspired by [code-blast-codemirror](https://github.com/chinchang/code-blast-codemirror) for CodeMirror 5.
 
+![Typing in an editor with the spark and float effects](demo/demo.gif)
+
 ```ts
 import { basicSetup, EditorView } from "codemirror"
 import { powerMode } from "codemirror-power-mode"
