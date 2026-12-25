@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>codemirror-power-mode</title>
+    <style>
+      body { margin: 0; padding: 2rem; background: #181a1f; color: #abb2bf; font: 16px/1.5 system-ui, sans-serif; }
+      main { max-width: 800px; margin: auto; }
+      form { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-bottom: 1rem; }
+      label { display: flex; align-items: center; gap: 0.5rem; }
+      .cm-editor { height: 60vh; font-size: 18px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>codemirror-power-mode</h1>
+      <form>
+        <label><input type="checkbox" name="enabled" checked /> Enabled</label>
+        <label>Effect <select name="effect"><option>spark</option><option>float</option></select></label>
+        <label>Particles <input type="range" name="particles" min="0" max="50" value="10" /></label>
+        <label>Shake <input type="range" name="shake" min="0" max="20" value="5" /></label>
+        <label><input type="checkbox" name="ignoreReducedMotion" /> Ignore reduced motion</label>
+      </form>
+      <div id="editor"></div>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
