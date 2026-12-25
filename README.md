@@ -1,9 +1,20 @@
 # codemirror-power-mode
 
+[![npm](https://img.shields.io/npm/v/codemirror-power-mode)](https://www.npmjs.com/package/codemirror-power-mode)
+[![license](https://img.shields.io/npm/l/codemirror-power-mode)](LICENSE)
+
 Power Mode for [CodeMirror 6](https://codemirror.net/): particles fly and the editor shakes as you type.
 Inspired by [code-blast-codemirror](https://github.com/chinchang/code-blast-codemirror) for CodeMirror 5.
 
 ![Typing in an editor with the spark and float effects](demo/demo.gif)
+
+## Install
+
+```sh
+npm install codemirror-power-mode
+```
+
+## Usage
 
 ```ts
 import { basicSetup, EditorView } from "codemirror"
