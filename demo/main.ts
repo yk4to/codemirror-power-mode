@@ -2,7 +2,7 @@ import { javascript } from "@codemirror/lang-javascript"
 import { Compartment } from "@codemirror/state"
 import { oneDark } from "@codemirror/theme-one-dark"
 import { basicSetup, EditorView } from "codemirror"
-import { powerMode, type PowerModeEffect } from "../src/index.js"
+import { type PowerModeEffect, powerMode } from "../src/index.js"
 
 const doc = `// Start typing!
 function greet(name) {

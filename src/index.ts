@@ -1,4 +1,4 @@
-import { combineConfig, Facet, type Extension } from "@codemirror/state"
+import { combineConfig, type Extension, Facet } from "@codemirror/state"
 import { type EditorView, type PluginValue, repositionTooltips, ViewPlugin, type ViewUpdate } from "@codemirror/view"
 import { ParticleLayer, type PowerModeEffect } from "./particles.js"
 

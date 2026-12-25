@@ -15,13 +15,13 @@ new EditorView({
 
 ## Options
 
-| Option | Default | Description |
-| --- | --- | --- |
-| `effect` | `"spark"` | `"spark"`: squares that fly up and fall. `"float"`: bubbles that scatter and shrink. |
-| `particles` | `10` | Maximum number of particles per cursor and keystroke. |
-| `shake` | `5` | Shake distance in pixels. `0` turns shaking off. |
-| `parent` | `document.body` | Element the canvas is added to. Set it when the editor is in a modal `<dialog>` or a fullscreen element. |
-| `ignoreReducedMotion` | `false` | Run even if the user prefers reduced motion. |
+| Option                | Default         | Description                                                                                              |
+| --------------------- | --------------- | -------------------------------------------------------------------------------------------------------- |
+| `effect`              | `"spark"`       | `"spark"`: squares that fly up and fall. `"float"`: bubbles that scatter and shrink.                     |
+| `particles`           | `10`            | Maximum number of particles per cursor and keystroke.                                                    |
+| `shake`               | `5`             | Shake distance in pixels. `0` turns shaking off.                                                         |
+| `parent`              | `document.body` | Element the canvas is added to. Set it when the editor is in a modal `<dialog>` or a fullscreen element. |
+| `ignoreReducedMotion` | `false`         | Run even if the user prefers reduced motion.                                                             |
 
 To toggle it or change options at runtime, put it in a
 [`Compartment`](https://codemirror.net/examples/config/#dynamic-configuration):
@@ -43,5 +43,7 @@ view.dispatch({ effects: power.reconfigure([]) })
 npm install
 npm run dev    # demo
 npm test       # needs `npx playwright install chromium`, or CHROMIUM_PATH
+npm run check  # lint and format check
+npm run format # apply fixes
 npm run build
 ```
