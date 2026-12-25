@@ -31,7 +31,7 @@
   },
   "peerDependencies": {
     "@codemirror/state": "^6.0.0",
-    "@codemirror/view": "^6.20.0"
+    "@codemirror/view": "^6.21.4"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.12",
@@ -47,5 +47,14 @@
     "typescript": "^7.1.2",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
+  },
+  "author": "Yuta Kato",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yk4to/codemirror-power-mode.git"
+  },
+  "homepage": "https://github.com/yk4to/codemirror-power-mode#readme",
+  "bugs": {
+    "url": "https://github.com/yk4to/codemirror-power-mode/issues"
   }
 }
